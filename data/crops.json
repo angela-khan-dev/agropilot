@@ -1,0 +1,112 @@
+{
+  "wheat": {
+    "urdu_name": "Gandum",
+    "season": "Rabi (sardiyon ki fasal)",
+    "sowing_time": "Late October se late November (Punjab mein best: 1-20 November)",
+    "water_needs": "Takreeban 4-5 pani. Pehla pani bohat zaroori hai, bijai ke 20-25 din baad (crown root stage).",
+    "diseases": [
+      {
+        "name": "Yellow Rust (Peeli Kungi)",
+        "symptoms": "Patton pe peeli dhaariyan ya pattiyan, ungli lagane pe peela powder lagta hai. Thandi aur nam mausam mein tezi se phailti hai.",
+        "treatment": "Fungicide jaise Propiconazole spray karein. Bimari phailne se pehle ya shuru mein spray zaroori hai. Agle saal ke liye rust-resistant variety lagayen."
+      },
+      {
+        "name": "Leaf Rust (Patta ki Kungi)",
+        "symptoms": "Patton ke upar chhote narangi-bhoore gol dhabbe.",
+        "treatment": "Fungicide spray (Propiconazole), aur resistant variety ka istemal."
+      },
+      {
+        "name": "Aphid (Tela)",
+        "symptoms": "Patton aur bulion pe chhote hare ya kaale keeray, patte chipchipe ho jate hain.",
+        "treatment": "Zyada hamla ho to agriculture officer ke mashware se insecticide spray karein. Pehle fasal ki nigrani rakhein."
+      }
+    ]
+  },
+  "rice": {
+    "urdu_name": "Chawal",
+    "season": "Kharif (garmiyon ki fasal)",
+    "sowing_time": "Nursery May se June, paniri ki muntaqili (transplanting) June se July",
+    "water_needs": "Bohat zyada pani, khet mein pani khara rehna chahiye (shuru mein lagbhag 2-3 inch).",
+    "diseases": [
+      {
+        "name": "Rice Blast",
+        "symptoms": "Patton pe aankh ya diamond jaisay bhoore dhabbe, bad mein gardan se bali toot sakti hai.",
+        "treatment": "Fungicide jaise Tricyclazole ka spray karein. Nitrogen khaad zyada na dalein."
+      },
+      {
+        "name": "Bacterial Leaf Blight",
+        "symptoms": "Patton ke kinaron se peeli-safed dhaariyan, patte sookhne lagte hain.",
+        "treatment": "Nitrogen khaad kam dalein, khet ka pani nikaal dein, resistant variety lagayen. Chemical ilaaj ke liye agriculture officer se mashwara karein."
+      },
+      {
+        "name": "Stem Borer (Tana Chhedne wali Sundi)",
+        "symptoms": "Tana ya gandhi sookh jati hai, 'dead heart' dikhta hai.",
+        "treatment": "Khet ki nigrani karein, hamla zyada ho to agriculture officer ke mashware se insecticide istemal karein."
+      }
+    ]
+  },
+  "cotton": {
+    "urdu_name": "Kapas",
+    "season": "Kharif (garmiyon ki fasal)",
+    "sowing_time": "Aprail ke aakhir se May tak (Punjab mein best: 1-31 May se pehle pehle)",
+    "water_needs": "Takreeban 5-6 pani, phool aur toray (boll) banne ke waqt pani ki kami na hone dein.",
+    "diseases": [
+      {
+        "name": "Cotton Leaf Curl Virus (CLCuV)",
+        "symptoms": "Patte upar ya neeche ki taraf mur jate hain, rageen mota ho jati hain.",
+        "treatment": "Is virus ka seedha ilaaj nahi, safed makhi (whitefly) ko control karein jo isay phailati hai. Resistant variety lagayen aur infected paudhe nikaal dein."
+      },
+      {
+        "name": "Whitefly (Safed Makhi)",
+        "symptoms": "Patton ke neeche chhoti safed makhiyan, patte chipchipe aur kaale (sooty mould).",
+        "treatment": "Nigrani rakhein, zaroorat ho to agriculture officer ke mashware se insecticide spray karein."
+      },
+      {
+        "name": "Pink Bollworm (Gulabi Sundi)",
+        "symptoms": "Toray (bolls) ke andar gulabi sundi, kapas kharab ho jata hai.",
+        "treatment": "Pheromone traps lagayen, fasal ke baad khet saaf karein, aur agriculture officer ke mashware se spray karein."
+      }
+    ]
+  },
+  "sugarcane": {
+    "urdu_name": "Ganna",
+    "season": "Saal bhar ki fasal (bahaar aur khizaan mein bijai)",
+    "sowing_time": "Bahaari: February se March. Khizaani: September se October.",
+    "water_needs": "Zyada pani chahiye, garmiyon mein har 8-10 din baad, sardiyon mein kam.",
+    "diseases": [
+      {
+        "name": "Red Rot (Surkh Sarna)",
+        "symptoms": "Tane ke andar surkh rang aur beech mein safed dhabbe, sirke jaisi boo.",
+        "treatment": "Bimari-se-paak beej istemal karein, resistant variety lagayen, infected paudhe jala dein ya door daal dein. Is ka pakka chemical ilaaj nahi."
+      },
+      {
+        "name": "Top Borer (Chotti ka Keera)",
+        "symptoms": "Ganne ke upar wali pattiyan sookh jati hain, 'dead heart'.",
+        "treatment": "Khet ki nigrani aur agriculture officer ke mashware se control karein."
+      }
+    ]
+  },
+  "maize": {
+    "urdu_name": "Makai",
+    "season": "Bahaari (spring) aur khizaani (autumn) dono",
+    "sowing_time": "Bahaari: January ke aakhir se February-March. Khizaani: July se August.",
+    "water_needs": "Takreeban 5-6 pani, phool aur dane banne ke waqt khaas khayal rakhein.",
+    "diseases": [
+      {
+        "name": "Fall Armyworm",
+        "symptoms": "Patton mein chhede, gobh (whorl) mein sundi aur mitti jaisa pasha.",
+        "treatment": "Shuru mein nigrani karein, hamla barhe to agriculture officer ke mashware se insecticide spray karein."
+      },
+      {
+        "name": "Leaf Blight",
+        "symptoms": "Patton pe lambe bhoore ya zard dhabbe.",
+        "treatment": "Resistant variety, fasal ki bari bari (rotation), aur zaroorat par fungicide agriculture officer ke mashware se."
+      }
+    ]
+  },
+  "general_rules": {
+    "spray_rule": "Agar agle 24 se 48 ghanton mein baarish ka imkan ho to spray na karein, kyunke dawai dho jayegi. Tez hawa mein bhi spray na karein. Subah ya shaam ka waqt behtar hai.",
+    "irrigation_rule": "Agar agle 1-2 din mein achi baarish ka imkan ho to pani rok dein, pani aur paisa bachega.",
+    "disclaimer": "Ye maloomat sirf aam rehnumai ke liye hain. Dawai ki miqdaar aur akhiri faisle ke liye apne ilaqe ke agriculture officer ya extension office se zaroor mashwara karein."
+  }
+}
